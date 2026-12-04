@@ -24,6 +24,12 @@
   ],
   "shipped": [
     {
+      "title": "goodhunch v1.0.0",
+      "detail": "release",
+      "url": "https://github.com/onlydole/goodhunch/releases/tag/v1.0.0",
+      "date": "2026-12-04"
+    },
+    {
       "title": "goodhunch v0.1.0",
       "detail": "release",
       "url": "https://github.com/onlydole/goodhunch/releases/tag/v0.1.0",
@@ -33,12 +39,6 @@
       "title": "tailord v1.3.2",
       "detail": "release",
       "url": "https://github.com/onlydole/tailord/releases/tag/v1.3.2",
-      "date": "2026-05-09"
-    },
-    {
-      "title": "tailord v1.3.1",
-      "detail": "release",
-      "url": "https://github.com/onlydole/tailord/releases/tag/v1.3.1",
       "date": "2026-05-09"
     }
   ],

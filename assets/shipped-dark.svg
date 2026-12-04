@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Recently shipped: goodhunch v0.1.0 (release · 2026-12-02); tailord v1.3.2 (release · 2026-05-09); tailord v1.3.1 (release · 2026-05-09)">
-  <title>Recently shipped: goodhunch v0.1.0 (release · 2026-12-02); tailord v1.3.2 (release · 2026-05-09); tailord v1.3.1 (release · 2026-05-09)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" role="img" aria-label="Recently shipped: goodhunch v1.0.0 (release · 2026-12-04); goodhunch v0.1.0 (release · 2026-12-02); tailord v1.3.2 (release · 2026-05-09)">
+  <title>Recently shipped: goodhunch v1.0.0 (release · 2026-12-04); goodhunch v0.1.0 (release · 2026-12-02); tailord v1.3.2 (release · 2026-05-09)</title>
   <style>
     .icon { fill: none; stroke: #93b9a7; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
     .fit { transform-box: fill-box; transform-origin: center; }
@@ -59,9 +59,9 @@
   <path d="M150 24 V152" stroke="#93b9a7" stroke-opacity="0.36"/>
   <text x="174" y="51" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2.6" fill="#93b9a7">RECENTLY SHIPPED</text>
 
-  <text x="174" y="92" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="29" font-weight="700" fill="#f7efe5">goodhunch v0.1.0</text>
+  <text x="174" y="92" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="29" font-weight="700" fill="#f7efe5">goodhunch v1.0.0</text>
 
-  <text x="174" y="132" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="0.6" fill="#b9a69c">release · 2026-12-02</text>
+  <text x="174" y="132" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="0.6" fill="#b9a69c">release · 2026-12-04</text>
   <g class="nudge" style="--d: 8.3s">
     <text x="1104" y="94" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2.3" fill="#93b9a7">VIEW</text>
     <path d="M1124 88 H1161 M1150 77 L1161 88 L1150 99" fill="none" stroke="#93b9a7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
