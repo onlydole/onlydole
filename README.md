@@ -9,7 +9,7 @@
   <a href="https://attentiondeficitpod.substack.com/p/attention-deficit-ep-9-think-before"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/podcast-dark.svg"><img src="assets/podcast-light.svg" width="100%" alt="Attention Deficit, with Alexa Griffith: Attention Deficit Ep. 9 – Think Before You Automate (2026-11-24); Will we be high-fiving robots at the next KubeCon? (2026-11-17); Attention Deficit Ep. 8 – GPT-6 Luna vs Sol. Can a harness close the gap? (2026-10-21)"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/onlydole/goodhunch/releases/tag/v1.0.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shipped-dark.svg"><img src="assets/shipped-light.svg" width="100%" alt="Recently shipped: goodhunch v1.0.0 (release · 2026-12-04); goodhunch v0.1.0 (release · 2026-12-02); tailord v1.3.2 (release · 2026-05-09)"></picture></a>
+  <a href="https://github.com/onlydole/goodhunch/releases/tag/v1.1.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shipped-dark.svg"><img src="assets/shipped-light.svg" width="100%" alt="Recently shipped: goodhunch v1.1.0 (release · 2026-12-07); goodhunch v1.0.0 (release · 2026-12-04); goodhunch v0.1.0 (release · 2026-12-02)"></picture></a>
 </p>
 <p align="center">
   <a href="https://creators.spotify.com/pod/profile/alexagriffith/episodes/Paying-Attention-in-the-Age-of-Agents-e3m9i24"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stage-dark.svg"><img src="assets/stage-light.svg" width="100%" alt="On stage: Paying Attention in the Age of Agents (Alexa&#x27;s Input (AI), panel episode · 2026-07-20); Lambda&#x27;s Long Game, Claude&#x27;s Complexity, and the AI Adoption Gap (LogiCast, Season 5 Episode 16 · 2026-04-29); Shaping the Future of Documentation. OSS, Knowledge, and Dosu (Software Plaza · 2025-12-05)"></picture></a>
@@ -36,9 +36,9 @@
 </li>
 <li><strong>Recently Shipped</strong>
 <ul>
+<li><a href="https://github.com/onlydole/goodhunch/releases/tag/v1.1.0">goodhunch v1.1.0</a> · release · 2026-12-07</li>
 <li><a href="https://github.com/onlydole/goodhunch/releases/tag/v1.0.0">goodhunch v1.0.0</a> · release · 2026-12-04</li>
 <li><a href="https://github.com/onlydole/goodhunch/releases/tag/v0.1.0">goodhunch v0.1.0</a> · release · 2026-12-02</li>
-<li><a href="https://github.com/onlydole/tailord/releases/tag/v1.3.2">tailord v1.3.2</a> · release · 2026-05-09</li>
 </ul>
 </li>
 <li><strong>On Stage</strong>
