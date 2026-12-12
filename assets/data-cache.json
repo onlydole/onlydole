@@ -136,8 +136,8 @@
       "last_success": "2026-12-12"
     },
     "reading": {
-      "state": "cached",
-      "last_success": "2026-12-11"
+      "state": "fresh",
+      "last_success": "2026-12-12"
     }
   }
 }
