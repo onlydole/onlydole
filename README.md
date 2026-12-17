@@ -79,6 +79,6 @@ for the people building with it.
 Talk to me about Kubernetes, open source, your latest side project,
 or a good hike in LA.
 
-<sub><!-- stamp:start -->Built: 2026-12-16 · cached or unavailable: reading<!-- stamp:end --> · refreshed every six hours by
+<sub><!-- stamp:start -->Built: 2026-12-17 · cached or unavailable: reading<!-- stamp:end --> · refreshed every six hours by
 [GitHub Actions](.github/workflows/build-profile.yml) ·
 [how it works](generator/)</sub>
