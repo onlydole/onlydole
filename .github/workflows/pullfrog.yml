@@ -60,7 +60,7 @@ jobs:
       # empty, the run takes the repo's console model, which the Router serves
       # when billing mode is Router.
       - name: Run agent
-        uses: pullfrog/pullfrog@362372298f2a831399dc2bb046775ff9f1e826d1 # v0.1.162
+        uses: pullfrog/pullfrog@b11d5d102880961dfd3efc685383784cf8d14b09 # v0.1.173
         with:
           prompt: ${{ inputs.prompt }}
           push: restricted
