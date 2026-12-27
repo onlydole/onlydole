@@ -24,6 +24,12 @@
   ],
   "shipped": [
     {
+      "title": "bowie v1.0.0",
+      "detail": "release",
+      "url": "https://github.com/onlydole/bowie/releases/tag/v1.0.0",
+      "date": "2026-12-27"
+    },
+    {
       "title": "goodhunch v1.1.3",
       "detail": "release",
       "url": "https://github.com/onlydole/goodhunch/releases/tag/v1.1.3",
@@ -33,12 +39,6 @@
       "title": "goodhunch v1.1.2",
       "detail": "release",
       "url": "https://github.com/onlydole/goodhunch/releases/tag/v1.1.2",
-      "date": "2026-12-25"
-    },
-    {
-      "title": "goodhunch v1.1.1",
-      "detail": "release",
-      "url": "https://github.com/onlydole/goodhunch/releases/tag/v1.1.1",
       "date": "2026-12-25"
     }
   ],
