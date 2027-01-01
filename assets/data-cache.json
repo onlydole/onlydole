@@ -92,7 +92,7 @@
       "mime": "image/jpeg"
     }
   },
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "podcast": [
     {
       "title": "Attention Deficit Ep. 9 – Think Before You Automate",
@@ -119,21 +119,20 @@
   "source_status": {
     "writing": {
       "state": "fresh",
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "via": "rss2json"
     },
     "podcast": {
-      "state": "fresh",
-      "last_success": "2026-12-31",
-      "via": "rss2json"
+      "state": "cached",
+      "last_success": "2026-12-31"
     },
     "shipped": {
       "state": "fresh",
-      "last_success": "2026-12-31"
+      "last_success": "2027-01-01"
     },
     "stage": {
       "state": "fresh",
-      "last_success": "2026-12-31"
+      "last_success": "2027-01-01"
     },
     "reading": {
       "state": "cached",
