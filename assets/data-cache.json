@@ -98,19 +98,22 @@
       "title": "Attention Deficit Ep. 9 – Think Before You Automate",
       "url": "https://attentiondeficitpod.substack.com/p/attention-deficit-ep-9-think-before",
       "date": "2026-11-24",
-      "published_at": "2026-11-24T19:46:27+00:00"
+      "published_at": "2026-11-24T19:46:27+00:00",
+      "via": "rss2json"
     },
     {
       "title": "Will we be high-fiving robots at the next KubeCon?",
       "url": "https://attentiondeficitpod.substack.com/p/will-we-be-high-fiving-robots-at",
       "date": "2026-11-17",
-      "published_at": "2026-11-17T18:51:52+00:00"
+      "published_at": "2026-11-17T18:51:52+00:00",
+      "via": "rss2json"
     },
     {
       "title": "Attention Deficit Ep. 8 – GPT-6 Luna vs Sol. Can a harness close the gap?",
       "url": "https://attentiondeficitpod.substack.com/p/attention-deficit-ep-8-gpt-6-luna",
       "date": "2026-10-21",
-      "published_at": "2026-10-21T13:04:23+00:00"
+      "published_at": "2026-10-21T13:04:23+00:00",
+      "via": "rss2json"
     }
   ],
   "source_status": {
@@ -120,8 +123,9 @@
       "via": "rss2json"
     },
     "podcast": {
-      "state": "cached",
-      "last_success": "2027-01-01"
+      "state": "fresh",
+      "last_success": "2027-01-02",
+      "via": "rss2json"
     },
     "shipped": {
       "state": "fresh",
